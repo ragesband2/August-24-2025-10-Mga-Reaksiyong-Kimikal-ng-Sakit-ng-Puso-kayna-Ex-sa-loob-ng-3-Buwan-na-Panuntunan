@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content content="width=device-width, initial-scale=1.0">
+    <title>Panduan Pagbawi mula sa Sakit ng Puso upang Ikaw ay Umahon Mabilis sa Ex sa loob ng 3 Buwan na Panuntunan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .reactions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .reaction-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: #ff6b9d;
+        }
+
+        .reaction-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6b9d;
+            margin-right: 10px;
+        }
+
+        .reaction-emoji {
+            font-size: 32px;
+            margin-right: 15px;
+        }
+
+        .reaction-title {
+            font-size: 18px;
+            color: #333;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .summary-section {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .summary-btn {
+            background: linear-gradient(45deg, #ff6b9d, #c44569);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 107, 157, 0.3);
+        }
+
+        .summary-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 107, 157, 0.4);
+        }
+
+        .listening-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #4CAF50;
+            opacity: 0;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #4CAF50;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transform: translateX(400px);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>10 Mga Reaksiyong Kimikal ng Sakit ng Puso upang Ikaw ay Umahon Mabilis sa Ex sa loob ng 3 Buwan na Panuntunan</h1>
+        
+        <div class="reactions-grid">
+            <div class="reaction-card" data-text="Paglabas ng Endorphin: Ang iyong utak ay naglalabas ng mga natural na pampamanhid para tulungan ka na umihiwalay emosyonal pagkatapos ng sakit ng puso. Ito ang paraan ng kalikasan upang bigyan ka ng panahon para gumaling at bumuo muli.">
+                <span class="reaction-number">1.</span>
+                <span class="reaction-emoji">🧠</span>
+                <span class="reaction-title">Paglabas ng Endorphin</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Pagbawas ng Cortisol: Habang ikaw ay lumalakad palayo, ang antas ng stress hormones ay bumababa na nagbibigay-daan sa mas malinaw na pag-iisip at mas mahusay na pagpapasya tungkol sa iyong hinaharap na relasyon.">
+                <span class="reaction-number">2.</span>
+                <span class="reaction-emoji">😌</span>
+                <span class="reaction-title">Pagbawas ng Cortisol</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Reset ng Oxytocin: Ang iyong hormong pagkakabit ay nag-rereset sa paglipas ng panahon, binabawasan ang obsesibong mga kaisipan tungkol sa iyong ex at tumutulong sa iyo na bumuo ng mas malusog na koneksyon sa hinaharap.">
+                <span class="reaction-number">3.</span>
+                <span class="reaction-emoji">❤️‍🩹</span>
+                <span class="reaction-title">Reset ng Oxytocin</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Detoks ng Dopamine: Pagputol sa sikliko ng adiksiyon ng iyong relasyon ay nagpapahintulot sa iyong mga receptor ng dopamine na mag-reset, ibabalik ang motibasyon at kasiyahan sa iba pang bahagi ng iyong buhay.">
+                <span class="reaction-number">4.</span>
+                <span class="reaction-emoji">⚡</span>
+                <span class="reaction-title">Detoks ng Dopamine</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Balanseng Serotonin: Habang nakatuon ka sa sarili mong pag-aalaga at positibong aktibidad, ang iyong antas ng serotonin ay natural na tumaas, laban sa depresyon at pagkabalisa.">
+                <span class="reaction-number">5.</span>
+                <span class="reaction-emoji">🌈</span>
+                <span class="reaction-title">Balanseng Serotonin</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Regulasyon ng Adrenalin: Ang tugon ng pakikipaglaban o pagtakbo ay nananatiling kalmado habang ginugunita mo ang iyong mga emosyon, nagreresulta sa mas mahusay na pattern ng pagtulog at pagbabawas ng mga atake ng pagkabalisa.">
+                <span class="reaction-number">6.</span>
+                <span class="reaction-emoji">🛌</span>
+                <span class="reaction-title">Regulasyon ng Adrenalin</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Aktibasyon ng Neuroplasticity: Ang iyong utak ay bumubuo ng bagong neural na landas habang nililikha mo ang bagong rutina at karanasan, literal na muling kablehan ang iyong mga paterno ng pag-iisip palayo sa iyong ex.">
+                <span class="reaction-number">7.</span>
+                <span class="reaction-emoji">🧩</span>
+                <span class="reaction-title">Aktibasyon ng Neuroplasticity</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Pagtaas ng GABA: Ang produksyon ng Gamma-Aminobutyric Acid ay tumaas sa pamamagitan ng mga gawain ng pagmamindfulness, nagtataguyod ng kalmaduhan at binabawasan ang sigla na makipag-ugnayan nang impulsibo sa iyong ex.">
+                <span class="reaction-number">8.</span>
+                <span class="reaction-emoji">🧘</span>
+                <span class="reaction-title">Pagtaas ng GABA</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Estabilidad ng Melatonin: Ang pinabuting kalidad ng pagtulog ay tumutulong na reguluhin ang iyong internal na orasan, pinapataas ang pangkalahatang emosyonal na katatagan at kognitibong function sa panahon ng paggaling.">
+                <span class="reaction-number">9.</span>
+                <span class="reaction-emoji">😴</span>
+                <span class="reaction-title">Estabilidad ng Melatonin</span>
+                <div class="listening-indicator"></div>
+            </div>
+            
+            <div class="reaction-card" data-text="Produksyon ng Anandamide: Kilala bilang 'molekula ng kasiyahan,' ito ay tumaas sa pamamagitan ng ehersisiyo at pagtawa, kontra sa sakit ng puso at nagtataguyod ng kasiyahan.">
+                <span class="reaction-number">10.</span>
+                <span class="reaction-emoji">😄</span>
+                <span class="reaction-title">Produksyon ng Anandamide</span>
+                <div class="listening-indicator"></div>
+            </div>
+        </div>
+        
+        <div class="summary-section">
+            <button class="summary-btn" id="summaryBtn">
+                💫 Pakinggan ang Buong Balangkas 💫
+            </button>
+        </div>
+    </div>
+    
+    <div class="notification" id="notification">
+        Pakinggan...
+    </div>
+
+    <script>
+        // Teksto-sa-Tinig na functionality
+        const synth = window.speechSynthesis;
+        let currentUtterance = null;
+
+        // Function upang salitain ang teksto
+        function speak(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Idagdag dito ang pagpili ng boses kung kinakailangan
+            // utterance.voice = ...;
+            
+            currentUtterance = utterance;
+            synth.speak(utterance);
+        }
+
+        // I-handle ang mga klik sa mga kard ng reaksyon
+        document.querySelectorAll('.reaction-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const textToSpeak = card.getAttribute('data-text');
+                
+                // Ipakita ang indikador ng pagpakinggan
+                const indicator = card.querySelector('.listening-indicator');
+                indicator.style.opacity = '1';
+                
+                // Ipakita ang notification
+                showNotification(`Pakinggan ang reaksyon ${card.querySelector('.reaction-number').textContent}`);
+                
+                // Salitain ang teksto
+                speak(textToSpeak);
+                
+                // Itago ang indikador pagkatapos ng ilang segundo
+                setTimeout(() => {
+                    indicator.style.opacity = '0';
+                }, 2000);
+            });
+        });
+
+        // I-handle ang klik sa button ng balangkas
+        document.getElementById('summaryBtn').addEventListener('click', () => {
+            const summaryText = `Ang iyong paggaling mula sa sakit ng puso ay kasama ang malakas na biokimikal na pagbabago. Sa loob ng tatlong buwan, ang iyong utak ay nagdaan sa malalaking pagbabago: ang endorphins ay nagbibigay ng natural na pampamanhid, ang cortisol ay bumababa na nagpapabuti sa iyong stress, ang oxytocin ay nag-rereset na tinutulungan kang makabuo ng mas malusog na koneksyon sa hinaharap. Ang serotonin ay bumabalanse na nagpapabuti sa mood, samantalang ang GABA ay nagtataguyod ng kalmaduhan. Ang neuroplasticity ay bumubuo ng bagong neural na landas, ang melatonin ay nagtatatag ng mas mainam na pagtulog, at ang anandamide ay nagtataguyod ng kasiyahan. Ang lahat ng mga reaksiyong kimikal na ito ay nagtatrabaho sama-sama upang tulungan kang gumaling emosyonal at bumuo ng katatagan para sa mas malusog na relasyon sa hinaharap.`;
+            
+            showNotification("Pakinggan ang buong balangkas");
+            speak(summaryText);
+        });
+
+        // Sistema ng notification
+        function showNotification(message) {
+            const notification = document.getElementById('notification');
+            notification.textContent = message;
+            notification.classList.add('show');
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+
+        // Itigil ang pagbigkas kapag iniwan ang pahina
+        window.addEventListener('beforeunload', () => {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+        });
+    </script>
+</body>
+</html>
